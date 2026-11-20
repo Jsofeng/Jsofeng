@@ -9,8 +9,8 @@
   <a href="mailto:jonathan.jf.zhao@gmail.com">
     <img src="https://img.shields.io/badge/Email-darkred?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
-  <a href="https://github.com/Jsofeng/NeuralCommit">
-    <img src="https://img.shields.io/badge/NeuralCommit-6E40C9?style=for-the-badge&logo=github&logoColor=white">
+  <a href="https://github.com/Jsofeng/my-agent">
+    <img src="https://img.shields.io/badge/Jarvis-6E40C9?style=for-the-badge&logo=github&logoColor=white">
   </a>
 </p>
 
@@ -21,7 +21,7 @@
 ```python
 jonathan = {
     "role":       "SWE Intern @ Atria Community  
-    "interests":  ["AI-native tooling", "open source", "data engineering", "anything that ships"],
+    "interests":  ["AI-native tooling", "data engineering", "anything that can automate my work"],
     "currently":  "Jarvis — Your own personalized agent that does day to day tasks for you",
     "oss":        "LangChain contributions PR's -> (issues #34746, #37184)",
     "outside":    ["volleyball 🏐", "trying out every food place in toronto 🍕", "gym 💪", "LeetCode at 2am 😭"],
