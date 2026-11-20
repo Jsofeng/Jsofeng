@@ -85,7 +85,7 @@ jonathan = {
 ### 🤖 [Jarvis](https://github.com/Jsofeng/my-agent)
 > Your Personal Agent
 
-`Python` `LangGraph (wip)` `llamaIndex (wip) ` `smolagents`
+`Python` `LangGraph (wip)` `llamaIndex (wip) ` `smolagents` `OAuth2.0`
 
 ---
 
