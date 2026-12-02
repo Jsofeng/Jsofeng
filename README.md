@@ -78,7 +78,7 @@ jonathan = {
 </p>
 
 
-## 🌟 Featured Projects
+## 🌟 My Projects
 
 ---
 
@@ -86,6 +86,13 @@ jonathan = {
 > Your Personal Agent
 
 `Python` `LangGraph (wip)` `llamaIndex (wip) ` `smolagents` `OAuth2.0`
+
+---
+
+### 🛋️ [RoomCraft 3D](https://github.com/Jsofeng/RoomCraft-3D)
+> 🥈 2nd Place @ Grok Bot Hackathon: AI room planner that shows real furniture in your space at true scale
+
+`Next.js` `TypeScript` `Three.js` `Gemini Vision` `ElevenLabs` `Tailwind`
 
 ---
 
