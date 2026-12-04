@@ -89,7 +89,7 @@ jonathan = {
 
 ---
 
-### 🛋️ [RoomCraft 3D](https://github.com/Jsofeng/RoomCraft-3D)
+### 🛋️ [RoomCraft 3D]([https://github.com/Jsofeng/RoomCraft-3D](https://github.com/LMRW5/Roomcraft))
 > 🥈 2nd Place @ Grok Bot Hackathon: AI room planner that shows real furniture in your space at true scale
 
 `Next.js` `TypeScript` `Three.js` `Gemini Vision` `ElevenLabs` `Tailwind`
