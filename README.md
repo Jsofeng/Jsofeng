@@ -21,10 +21,10 @@
 ```python
 jonathan = {
     "role":       "SWE Intern @ Atria Community  
-    "interests":  ["AI-native tooling", "data engineering", "anything that can automate my work"],
+    "interests":  ["Fintech", "Quant", "anything that can automate my work"],
     "currently":  "Jarvis — Your own personalized agent that does day to day tasks for you",
     "oss":        "LangChain contributions PR's -> (issues #34746, #37184)",
-    "outside":    ["volleyball 🏐", "trying out every food place in toronto 🍕", "gym 💪", "LeetCode at 2am 😭"],
+    "outside":    ["volleyball 🏐", "Golf (HI: 13.5)", "trying out every food place in toronto 🍕", "gym 💪"],
     "contact":    "jonathan.jf.zhao@gmail.com",
 }
 ```
